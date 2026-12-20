@@ -47,7 +47,17 @@ if ('IntersectionObserver' in window) {
 }
 
 const siteHeader = document.querySelector('.site-header');
-const updateHeader = () => siteHeader?.classList.toggle('is-scrolled', window.scrollY > 12);
+const updateHeader = () => {
+  siteHeader?.classList.toggle('is-scrolled', window.scrollY > 12);
+  if (window.scrollY < 80) {
+    navItems.forEach((link) => {
+      const isHome = link.getAttribute('href') === '#home';
+      link.classList.toggle('is-active', isHome);
+      if (isHome) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+};
 updateHeader();
 window.addEventListener('scroll', updateHeader, { passive: true });
 
