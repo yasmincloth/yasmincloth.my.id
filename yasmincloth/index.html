@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f9e6f2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-style='italic' fill='%23a30099'%3EY%3C/text%3E%3C/svg%3E">
+    <meta name="description" content="YASMIN CLOTH.ID menghadirkan pilihan busana Syar’i dan gaya kasual untuk keseharian.">
+    <title>YASMIN CLOTH.ID — Busana Syar’i dan Kasual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-label="Beranda Yasmin Cloth.ID">
+          <img class="brand__logo" src="public/assets/images/yasmin-cloth-logo.jpeg" alt="Logo Yasmin Cloth.ID" width="62" height="62">
+          <span class="brand__text">
+            <span class="brand__name">YASMIN CLOTH.ID</span>
+            <span class="brand__tagline">BUTIK BUSANA SANTUN INDONESIA</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Buka navigasi">
+          <span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="primary-links">
+          <a class="nav-link is-active" href="#home">Beranda</a>
+          <a class="nav-link" href="#about">Tentang Kami</a>
+          <a class="nav-link" href="#collections">Koleksi</a>
+          <a class="nav-link" href="#gallery">Galeri</a>
+          <a class="nav-link" href="#location">Lokasi</a>
+          <a class="nav-link" href="#contact">Kontak</a>
+        </div>
+
+        <a class="button button--light nav-contact" href="https://wa.me/6282326248171" target="_blank" rel="noopener noreferrer">
+          <span>WhatsApp</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+      <div class="hairline"></div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <div class="hero__message">
+            <p class="eyebrow"><span class="eyebrow__line"></span>GAYA SANTUN · INDONESIA</p>
+            <h1 id="hero-title">Temukan Gaya,<br><em>Rayakan Pesona<br>Setiap Hari.</em></h1>
+            <p class="hero__description">Busana Syar’i dan gaya kasual untuk keseharian.</p>
+            <a class="button button--dark" href="#collections"><span>Lihat Koleksi</span><span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero__folio">
+            <div class="hairline"></div>
+            <div class="folio-labels"><span>PILIHAN YASMIN</span><span>01 / 07</span></div>
+          </div>
+        </div>
+        <div class="hero__image-wrap">
+          <img class="hero__image" src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.37.jpeg" alt="Celana jeans biru ditata bersama tulip dan sandal putih" fetchpriority="high" width="1080" height="1074">
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <figure class="about__figure">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38.jpeg" alt="Deretan busana rajut warna lembut pada gantungan" width="1080" height="1431" loading="lazy">
+          <figcaption><span>01 / PILIHAN BUSANA</span><span>YASMIN CLOTH.ID</span></figcaption>
+        </figure>
+        <div class="about__story">
+          <p class="eyebrow"><span class="eyebrow__line"></span>TENTANG KAMI</p>
+          <h2 id="about-title">Pilihan busana<br>untuk gaya Anda</h2>
+          <p>YASMIN CLOTH.ID menghadirkan pilihan busana Syar’i dan pakaian kasual.</p>
+          <p>Mulai dari gamis dan hijab hingga kemeja, blus, dan pakaian sehari-hari, temukan ragam gaya dalam satu pilihan.</p>
+        </div>
+      </section>
+
+      <section class="collections section-pad section-pad--wide" id="collections" aria-labelledby="collections-title">
+        <div class="section-heading section-heading--split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>KOLEKSI KAMI</p>
+            <h2 id="collections-title">Dua gaya pilihan Yasmin</h2>
+          </div>
+          <p class="section-heading__note">Pilihan busana Syar’i dan kasual untuk menemani keseharian.</p>
+        </div>
+        <div class="collection-grid">
+          <article class="collection-card">
+            <div class="collection-photo-grid collection-photo-grid--three">
+              <figure class="collection-photo-grid__feature"><img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.39%20(1).jpeg" alt="Gamis putih berhias bordir dipajang di butik" width="1080" height="1432" loading="lazy"></figure>
+              <figure><img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38%20(2).jpeg" alt="Hijab bermotif warna plum dan pilihan hijab dalam kemasan" width="1440" height="1440" loading="lazy"></figure>
+              <figure><img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.39.jpeg" alt="Rok panjang warna putih dan navy digantung berjajar" width="1200" height="1600" loading="lazy"></figure>
+            </div>
+            <div class="collection-card__caption">
+              <div class="collection-card__title"><h3>Koleksi Syar’i</h3><span>01</span></div>
+              <p>Gamis, hijab, dan pilihan busana Syar’i.</p>
+            </div>
+            <div class="hairline"></div>
+          </article>
+          <article class="collection-card">
+            <div class="collection-photo-grid collection-photo-grid--three">
+              <figure class="collection-photo-grid__feature"><img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.37%20(1).jpeg" alt="Deretan kemeja bermotif bunga dalam beberapa warna" width="1080" height="1440" loading="lazy"></figure>
+              <figure><img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38%20(1).jpeg" alt="Celana jeans biru ditata bersama sepatu hitam" width="1080" height="1435" loading="lazy"></figure>
+              <figure><img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.37.jpeg" alt="Celana jeans biru ditata bersama tulip dan sandal putih" width="1080" height="1074" loading="lazy"></figure>
+            </div>
+            <div class="collection-card__caption">
+              <div class="collection-card__title"><h3>Koleksi Kasual</h3><span>02</span></div>
+              <p>Kemeja, blus, celana jeans, dan pakaian untuk keseharian.</p>
+            </div>
+            <div class="hairline"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lookbook section-pad section-pad--wide" id="lookbook" aria-labelledby="lookbook-title">
+        <div class="section-heading lookbook__heading">
+          <p class="eyebrow"><span class="eyebrow__line"></span>INSPIRASI GAYA</p>
+          <h2 id="lookbook-title">Ragam gaya Yasmin</h2>
+          <p>Lihat detail pilihan busana Syar’i dan kasual dari dekat.</p>
+        </div>
+        <div class="lookbook-grid">
+          <figure class="lookbook-card lookbook-card--one">
+            <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.39.jpeg" alt="Rok panjang putih dan navy berjajar di butik" width="1200" height="1600" loading="lazy">
+            <figcaption><span>Rok putih dan navy</span><small>GAYA 01</small></figcaption>
+          </figure>
+          <figure class="lookbook-card lookbook-card--two">
+            <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38%20(1).jpeg" alt="Celana jeans biru dengan sepasang sepatu hitam" width="1080" height="1435" loading="lazy">
+            <figcaption><span>Jeans sehari-hari</span><small>GAYA 02</small></figcaption>
+          </figure>
+          <figure class="lookbook-card lookbook-card--three">
+            <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38%20(2).jpeg" alt="Detail hijab bermotif warna plum" width="1440" height="1440" loading="lazy">
+            <figcaption><span>Detail hijab plum</span><small>DETAIL 01</small></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="values section-pad section-pad--compact" aria-labelledby="values-title">
+        <div class="section-heading values__heading">
+          <p class="eyebrow"><span class="eyebrow__line"></span>PILIHAN YASMIN</p>
+          <h2 id="values-title">Ragam untuk gaya Anda</h2>
+        </div>
+        <div class="values-grid">
+          <article class="value-card"><div class="hairline"></div><p class="value-card__number">/ 01</p><h3>Busana Syar’i</h3><p>Temukan pilihan gamis, hijab, dan busana bernuansa santun.</p></article>
+          <article class="value-card"><div class="hairline"></div><p class="value-card__number">/ 02</p><h3>Gaya Kasual</h3><p>Pilihan kemeja, blus, celana jeans, dan busana untuk keseharian.</p></article>
+          <article class="value-card"><div class="hairline"></div><p class="value-card__number">/ 03</p><h3>Ragam Pilihan</h3><p>Jelajahi koleksi Yasmin dan temukan gaya yang sesuai untuk Anda.</p></article>
+        </div>
+      </section>
+
+      <section class="gallery section-pad section-pad--wide" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading section-heading--split gallery__heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>GALERI PRODUK</p>
+            <h2 id="gallery-title">Pilihan produk Yasmin</h2>
+          </div>
+          <a class="instagram-link" href="https://instagram.com/yasmincloth.id" target="_blank" rel="noopener noreferrer"><span>@yasmincloth.id</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="gallery-grid">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.39%20(1).jpeg" alt="Gamis putih berhias bordir yang dipajang di butik" width="1080" height="1432" loading="lazy">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38%20(2).jpeg" alt="Hijab bermotif warna plum dan produk dalam kemasan" width="1440" height="1440" loading="lazy">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.39.jpeg" alt="Pilihan rok panjang warna putih dan navy" width="1200" height="1600" loading="lazy">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.37%20(1).jpeg" alt="Kemeja bermotif bunga dalam beberapa warna" width="1080" height="1440" loading="lazy">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.37.jpeg" alt="Celana jeans dengan tulip dan sandal putih" width="1080" height="1074" loading="lazy">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38%20(1).jpeg" alt="Celana jeans dengan sepatu hitam" width="1080" height="1435" loading="lazy">
+          <img src="public/assets/images/WhatsApp%20Image%202026-12-20%20at%2010.02.38.jpeg" alt="Deretan busana rajut dalam warna-warna lembut" width="1080" height="1431" loading="lazy">
+        </div>
+        <div class="gallery-note"><span>DETAIL PRODUK YASMIN CLOTH.ID</span><span>01 — 07</span></div>
+      </section>
+
+      <section class="location section-pad section-pad--wide" id="location" aria-labelledby="location-title">
+        <div class="section-heading section-heading--split location__heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>LOKASI KAMI</p>
+            <h2 id="location-title">Temukan Yasmin Cloth.ID</h2>
+          </div>
+          <a class="button button--dark location__directions" href="https://share.google/bgWZntc82phTNFvAG" target="_blank" rel="noopener noreferrer">
+            <span>Lihat Petunjuk Arah</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="location-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Butik%20Yasmincloth&amp;output=embed"
+            title="Peta Google Maps untuk Butik Yasmincloth"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="contact__intro">
+          <p class="eyebrow"><span class="eyebrow__line"></span>KONTAK</p>
+          <h2 id="contact-title">Hubungi kami</h2>
+          <p>Hubungi Yasmin Cloth.ID melalui kanal berikut.</p>
+        </div>
+        <div class="contact-list" aria-label="Kanal kontak">
+          <a href="https://wa.me/6282326248171" target="_blank" rel="noopener noreferrer"><strong>WhatsApp</strong><span>082326248171</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://instagram.com/yasmincloth.id" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong><span>YASMINCLOTH.ID</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://facebook.com/YASMINCLOTH.ID" target="_blank" rel="noopener noreferrer"><strong>Facebook</strong><span>YASMINCLOTH.ID</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-pad section-pad--wide">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="footer-brand__lockup" href="#home" aria-label="Beranda Yasmin Cloth.ID">
+            <img src="public/assets/images/yasmin-cloth-logo.jpeg" alt="" width="66" height="66" loading="lazy">
+            <span>YASMIN CLOTH.ID</span>
+          </a>
+          <p>Pilihan busana Syar’i dan gaya kasual dari Yasmin Cloth.ID.</p>
+        </div>
+        <div class="footer-column">
+          <h2>JELAJAHI</h2>
+          <div class="footer-nav">
+            <div><a href="#home">Beranda</a><a href="#about">Tentang Kami</a><a href="#collections">Koleksi</a></div>
+            <div><a href="#gallery">Galeri</a><a href="#contact">Kontak</a></div>
+          </div>
+        </div>
+        <div class="footer-column footer-social">
+          <h2>IKUTI YASMIN</h2>
+          <a href="https://instagram.com/yasmincloth.id" target="_blank" rel="noopener noreferrer">Instagram&nbsp; ↗</a>
+          <a href="https://facebook.com/YASMINCLOTH.ID" target="_blank" rel="noopener noreferrer">Facebook&nbsp; ↗</a>
+          <a href="https://wa.me/6282326248171" target="_blank" rel="noopener noreferrer">WhatsApp&nbsp; ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© YASMIN CLOTH.ID</span><span>INDONESIA</span></div>
+    </footer>
+  </body>
+</html>
